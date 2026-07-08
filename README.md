@@ -1,6 +1,5 @@
-- 👋 Hi, I’m @iamareuben
-- 👀 I’m interested in logistics software and ecom
-- 🌱 I’m currently learning React
+- 👋 Hi, I’m @reubenmade
+- 👀 I’m interested in logistics software, ecom, and grocery
 - 💞️ I’m looking to collaborate on Shopify Apps
 - 📫 Reach me at reuben.posthuma@gmail.com
 
