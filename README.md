@@ -1,7 +1,4 @@
-- 👋 Hi, I’m @reubenmade
-- 👀 I’m interested in logistics software, ecom, and grocery
-- 💞️ I’m looking to collaborate on Shopify Apps
-- 📫 Reach me at reuben.posthuma@gmail.com
+Recovering software engineer in Christchurch, NZ. Marketing by day. Otherwise: building a Kobo reading OS with agent hooks and building @reubenmade on IG — stories about NZ grocery and FMCG
 
 <!---
 iamareuben/iamareuben is a ✨ special ✨ repository because its `README.md` (this file) appears on your GitHub profile.
